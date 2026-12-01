@@ -148,6 +148,10 @@
     "name": "2099",
     "price": 200
   },
+  "123100016173083": {
+    "name": "Dowager of the Federation",
+    "price": 2000000
+  },
   "123317074418230": {
     "name": "Concrete Playground",
     "price": 200
@@ -237,6 +241,10 @@
     "name": "Vicennial Balloons",
     "price": 145
   },
+  "74457178768653": {
+    "name": "The Null Star",
+    "price": 1010101
+  },
   "76475054135932": {
     "name": "Supernova Lips",
     "price": 30
@@ -277,6 +285,10 @@
   "83371670374297": {
     "name": "Spiderweb Smokey Eyes",
     "price": 30
+  },
+  "84271337813105": {
+    "name": "Ghostly Pumpkin Head",
+    "price": 310000
   },
   "85968576110918": {
     "name": "Candles of Pwnage",
